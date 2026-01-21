@@ -1,0 +1,26 @@
+# JANE Voice Assistant - Python Dependencies
+
+# Text-to-Speech
+pyttsx3>=2.90
+edge-tts>=6.1.0
+
+# Speech Recognition
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.11
+
+# Audio Playback
+pygame>=2.5.0
+
+# AI/LLM
+ollama>=0.1.0
+
+# System Tray & UI
+pystray>=0.19.0
+Pillow>=10.0.0
+
+# Async Support (for edge-tts)
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# Utilities
+certifi>=2023.0.0
